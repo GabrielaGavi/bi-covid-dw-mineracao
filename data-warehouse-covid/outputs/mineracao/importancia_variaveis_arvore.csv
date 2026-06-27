@@ -1,0 +1,26 @@
+variavel,importancia
+num__ano,0.9774383384765628
+num__mes,0.015799598777569653
+cat__dif_respiratoria_Sim,0.0019559203329783765
+num__idade_anos,0.0018816540405029631
+cat__cefaleia_Sim,0.001226726406458262
+cat__com_renal_Não,0.0006620641545275145
+cat__resultado_rt_pcr_Não Informado,0.00022576501215968282
+cat__com_diabetes_Não,0.00019292997435399467
+cat__coriza_Não,0.00016109591565577157
+cat__com_cardio_Não,0.00012396942639388803
+cat__com_cardio_Sim,0.00011652907159185757
+cat__tosse_Sim,9.548645521043898e-05
+cat__cefaleia_Não,5.0810453222384884e-05
+cat__escolaridade_Ignorado,3.4378352496391216e-05
+cat__dor_garganta_Não,1.3411396397110858e-05
+cat__resultado_teste_rap_Não Informado,7.088791968883564e-06
+cat__sexo_M,6.858271246565639e-06
+cat__faixa_etaria_70 a 79 anos,6.440340659666096e-06
+cat__com_pulmao_Sim,9.34350043781587e-07
+cat__possui_deficiencia_Não Informado,0.0
+cat__municipio_CONCEICAO DO CASTELO,0.0
+cat__com_diabetes_-,0.0
+cat__com_pulmao_Não,0.0
+cat__municipio_BOM JESUS DO NORTE,0.0
+cat__resultado_sorol_igg_Reagente,0.0

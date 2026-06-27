@@ -1,0 +1,3 @@
+antecedente,consequente,suporte,confianca,lift,ocorrencias
+com_cardio + dif_respiratoria,internado,0.001425,0.10395136778115502,14.223676321252682,171
+dif_respiratoria + sexo=M,internado,0.0017583333333333333,0.07009966777408638,9.59174473533679,211
